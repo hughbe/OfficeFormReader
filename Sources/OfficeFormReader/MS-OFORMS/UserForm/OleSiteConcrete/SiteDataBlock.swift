@@ -77,7 +77,7 @@ public struct SiteDataBlock {
             self.tabIndex = nil
         }
         
-        /// ClsidCacheIndex (2 bytes): A signed integer that specifies the value of the ClsidCacheIndex property.
+        /// ClsidCacheIndex (2 bytes): An unsigned integer that specifies the value of the ClsidCacheIndex property.
         if mask.fClsidCacheIndex {
             self.clsidCacheIndex = try dataStream.read(endianess: .littleEndian)
         } else {

@@ -16,9 +16,8 @@ import MsgReader
 
 let data = Data(contentsOfFile: "<path-to-file>.doc")!
 let parentFile = try CompoundFile(data: data)
-var rootStorage = parentFile.rootStorage
-var macros = rootStorage.children["Macros"]!
-let form = try UserForm(storage: macros.children["UserForm1"]!)
+let macros = parentFile.rootStorage["Macros"]!
+let form = try UserForm(storage: macros["UserForm1"]!)
 for site in form.formControl.siteData.sites {
     print(site)
 }

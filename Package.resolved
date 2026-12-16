@@ -6,8 +6,8 @@
         "repositoryURL": "https://github.com/hughbe/CompoundFileReader",
         "state": {
           "branch": null,
-          "revision": "68d65eb68a0df6bb90261dbb0f6191f1609755f3",
-          "version": "1.0.10"
+          "revision": "3fcbd0524d966c807093e918082c1a981d4c9fdc",
+          "version": "2.1.2"
         }
       },
       {
@@ -15,8 +15,8 @@
         "repositoryURL": "https://github.com/hughbe/DataStream",
         "state": {
           "branch": null,
-          "revision": "858175a666cd9d9d45b2d9a364dba61a41940120",
-          "version": "2.0.3"
+          "revision": "315b0670af2dda41d3c4182de1aef78ca924dae4",
+          "version": "2.1.4"
         }
       },
       {
@@ -42,8 +42,8 @@
         "repositoryURL": "https://github.com/hughbe/SwiftBitField",
         "state": {
           "branch": null,
-          "revision": "993f2e4ec4d4edfc598abd3e87cc813e937cffc1",
-          "version": "1.0.0"
+          "revision": "720902c12584401b9b66504f03529ea9dcd9d019",
+          "version": "1.0.2"
         }
       },
       {
@@ -51,8 +51,8 @@
         "repositoryURL": "https://github.com/hughbe/WindowsDataTypes",
         "state": {
           "branch": null,
-          "revision": "2d0efa7a0fbdb3eae9ff99456cb864382b883f4d",
-          "version": "1.0.10"
+          "revision": "e43277984350e5c4aae74a9ef705debf90403454",
+          "version": "1.2.2"
         }
       },
       {

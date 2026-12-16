@@ -19,8 +19,7 @@ public struct UserForm {
     public let compObjStream: CompObjStream?
     
     public init(parentStorage: CompoundFileStorage, site: OleSiteConcreteControl) throws {
-        var parentStorage = parentStorage
-        guard let storage = parentStorage.children[getEmbeddedParentStorageName(site: site)] else {
+        guard let storage = parentStorage[getEmbeddedParentStorageName(site: site)] else {
             throw OfficeFormFileError.corrupted
         }
         
@@ -33,27 +32,25 @@ public struct UserForm {
     }
     
     public init(storage: CompoundFileStorage) throws {
-        var storage = storage
-        
-        guard let formStorage = storage.children["f"] else {
+        guard let formStorage = storage["f"] else {
             throw OfficeFormFileError.corrupted
         }
         
-        var formDataStream = formStorage.dataStream
+        var formDataStream = try formStorage.readDataStream()
         self.formControl = try FormControl(dataStream: &formDataStream)
         
-        guard let objectStorage = storage.children["o"] else {
+        guard let objectStorage = storage["o"] else {
             throw OfficeFormFileError.corrupted
         }
 
-        var objectDataStream = objectStorage.dataStream
+        var objectDataStream = try objectStorage.readDataStream()
         self.objectData = try ObjectData(dataStream: &objectDataStream,
                                          storage: storage,
                                          siteData: self.formControl.siteData,
                                          count: objectDataStream.count)
         
-        if let compObjStorage = storage.children["\u{0001}CompObj"] {
-            var compObjDataStream = compObjStorage.dataStream
+        if let compObjStorage = storage["\u{0001}CompObj"] {
+            var compObjDataStream = try compObjStorage.readDataStream()
             self.compObjStream = try CompObjStream(dataStream: &compObjDataStream, count: compObjDataStream.count)
         } else {
             self.compObjStream = nil

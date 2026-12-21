@@ -55,6 +55,9 @@ public struct StdFont {
         }
         
         /// FontFace (variable): An ASCII string that specifies the name of the font.
-        self.fontFace = try dataStream.readString(count: Int(self.bFaceLen), encoding: .ascii)!
+        guard let fontFace = try dataStream.readString(count: Int(self.bFaceLen), encoding: .ascii) else {
+            throw OfficeFormFileError.corrupted
+        }
+        self.fontFace = fontFace
     }
 }

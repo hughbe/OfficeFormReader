@@ -6,8 +6,8 @@
         "repositoryURL": "https://github.com/hughbe/CompoundFileReader",
         "state": {
           "branch": null,
-          "revision": "3fcbd0524d966c807093e918082c1a981d4c9fdc",
-          "version": "2.1.2"
+          "revision": "2136829427b56b8376363edcd398835b52eecd03",
+          "version": "2.1.6"
         }
       },
       {
@@ -15,8 +15,8 @@
         "repositoryURL": "https://github.com/hughbe/DataStream",
         "state": {
           "branch": null,
-          "revision": "315b0670af2dda41d3c4182de1aef78ca924dae4",
-          "version": "2.1.4"
+          "revision": "768c49dbb0afb9b5aaa8fb0257999c5bab58eacd",
+          "version": "2.1.7"
         }
       },
       {
@@ -51,8 +51,8 @@
         "repositoryURL": "https://github.com/hughbe/WindowsDataTypes",
         "state": {
           "branch": null,
-          "revision": "e43277984350e5c4aae74a9ef705debf90403454",
-          "version": "1.2.2"
+          "revision": "aa227c0ccf1c64bd3e0347f9bc3844abdbf0f1a0",
+          "version": "1.2.3"
         }
       },
       {
